@@ -15,7 +15,7 @@ class TodoCreateSchema(TodoBase): #Here referring same Base Model validation, so
 
 #Response schema
 
-class Todo(TodoBase): #Here referring same Base Model validation with additional id validation
+class TodoGetScheama(TodoBase): #Here referring same Base Model validation with additional id validation
     id : int
     class Config:
         orm_mode = True # It converts ORM object into json data
